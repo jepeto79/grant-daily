@@ -25,7 +25,12 @@
       "source": "소상공인24 공고",
       "source_url": "https://www.sbiz24.kr/#/pbanc/662",
       "verified": "2026-12-10 · 소상공인24 공고 본문(공고문 PDF)에서 확인",
-      "tags": ["투자유치", "정책자금", "매칭융자", "소상공인"]
+      "tags": [
+        "투자유치",
+        "정책자금",
+        "매칭융자",
+        "소상공인"
+      ]
     },
     {
       "id": "crowdfunding-2026",
@@ -45,7 +50,12 @@
       "source": "소상공인24 공고",
       "source_url": "https://www.sbiz24.kr/#/pbanc/664",
       "verified": "2026-12-10 · 소상공인24 공고 본문에서 확인",
-      "tags": ["크라우드펀딩", "자금조달", "리워드형", "소상공인"]
+      "tags": [
+        "크라우드펀딩",
+        "자금조달",
+        "리워드형",
+        "소상공인"
+      ]
     },
     {
       "id": "hopelreturn-homplus-2027",
@@ -58,14 +68,19 @@
       "amount_tag": "사업화자금",
       "open": "2026-12-09",
       "deadline": "2026-12-23",
-      "deadline_time": "23:59",
+      "deadline_time": "",
       "howto": "소상공인24에서 온라인 접수",
       "contact": "소진공 통합콜센터 1533-0100 / 소상공인24 1644-5302",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128336",
       "source": "기업마당 공고",
       "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128336",
       "verified": "2026-12-10 · 기업마당 공고 본문에서 확인",
-      "tags": ["재창업", "폐업", "희망리턴패키지", "홈플러스"]
+      "tags": [
+        "재창업",
+        "폐업",
+        "희망리턴패키지",
+        "홈플러스"
+      ]
     },
     {
       "id": "gyeonggi-village-enterprise-2027",
@@ -78,14 +93,19 @@
       "amount_tag": "최대 5천만원",
       "open": "2026-12-09",
       "deadline": "2026-12-23",
-      "deadline_time": "18:00",
+      "deadline_time": "",
       "howto": "주사무소 소재지 시·군 마을기업 담당부서로 방문 또는 우편 접수",
       "contact": "경기도 공동체지원과 031-8008-3571 / 시·군 담당부서",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128326",
       "source": "기업마당 공고",
       "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128326",
       "verified": "2026-12-10 · 기업마당 공고 본문에서 확인",
-      "tags": ["마을기업", "공동체", "경기", "사업비"]
+      "tags": [
+        "마을기업",
+        "공동체",
+        "경기",
+        "사업비"
+      ]
     },
     {
       "id": "anyang-innovation-space-2027",
@@ -105,7 +125,12 @@
       "source": "경기스타트업플랫폼 공고",
       "source_url": "https://www.gsp.or.kr/supportProject/UVSD0001.do?sportSeq=6440",
       "verified": "2026-12-10 · 경기스타트업플랫폼·K-Startup 공고에서 확인",
-      "tags": ["안양", "입주공간", "보육", "경기"]
+      "tags": [
+        "안양",
+        "입주공간",
+        "보육",
+        "경기"
+      ]
     },
     {
       "id": "seoul-young-connect-2027",
@@ -125,7 +150,12 @@
       "source": "서울특별시 공고",
       "source_url": "https://www.seoul.go.kr/news/news_notice.do?nttNo=471403",
       "verified": "2026-12-10 · 서울시 공고 원문에서 확인",
-      "tags": ["인턴십", "청년", "고용", "서울"]
+      "tags": [
+        "인턴십",
+        "청년",
+        "고용",
+        "서울"
+      ]
     },
     {
       "id": "tokyo-kit-dx-2027",
@@ -138,14 +168,20 @@
       "amount_tag": "부스비 70%",
       "open": "2026-12-09",
       "deadline": "2026-12-31",
-      "deadline_time": "18:00",
+      "deadline_time": "",
       "howto": "중소기업 해외전시포털(smes.go.kr/sme-expo)에서 온라인 접수",
       "contact": "한국디지털컨버전스협회 02-2658-0958",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128331",
       "source": "기업마당 공고",
       "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128331",
       "verified": "2026-12-10 · 기업마당 공고 본문에서 확인",
-      "tags": ["해외전시", "수출", "IT", "AI", "일본"]
+      "tags": [
+        "해외전시",
+        "수출",
+        "IT",
+        "AI",
+        "일본"
+      ]
     },
     {
       "id": "dmea-2027",
@@ -158,14 +194,19 @@
       "amount_tag": "부스비 70%",
       "open": "2026-12-10",
       "deadline": "2026-12-22",
-      "deadline_time": "18:00",
+      "deadline_time": "",
       "howto": "중소기업 해외전시포털(smes.go.kr/sme-expo)에서 온라인 접수",
       "contact": "케이메디허브 글로벌커뮤니케이션팀 053-790-5181",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128339",
       "source": "기업마당 공고",
       "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128339",
       "verified": "2026-12-10 · 기업마당 공고 본문에서 확인",
-      "tags": ["해외전시", "디지털헬스케어", "수출", "독일"]
+      "tags": [
+        "해외전시",
+        "디지털헬스케어",
+        "수출",
+        "독일"
+      ]
     }
   ]
 }

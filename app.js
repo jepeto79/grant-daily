@@ -122,7 +122,7 @@
       "</dl>" +
       (tags ? '<p class="tags">' + tags + "</p>" : "") +
       '<div class="card-foot">' +
-        '<p class="deadline">접수 마감 <strong>' + esc(formatDate(g.deadline)) + " " + esc(g.deadline_time || "18:00") + "</strong></p>" +
+        '<p class="deadline">접수 마감 <strong>' + esc(formatDate(g.deadline)) + (g.deadline_time ? " " + esc(g.deadline_time) : "") + "</strong></p>" +
         '<div class="foot-btns">' +
           '<button class="copy-btn" type="button" data-copy-id="' + esc(g.id) + '" aria-label="공고 요약 복사">공고 요약 복사</button>' +
           '<a class="join-btn" href="' + esc(g.url) + '" target="_blank" rel="noopener nofollow">자세히 보기</a>' +
@@ -222,7 +222,7 @@
       "· 주관: " + g.org,
       "· 대상: " + g.target,
       "· 지원: " + g.benefit,
-      "· 접수 마감: " + g.deadline + " " + (g.deadline_time || "18:00") + (g.open ? " (접수 시작 " + g.open + ")" : ""),
+      "· 접수 마감: " + g.deadline + (g.deadline_time ? " " + g.deadline_time : "") + (g.open ? " (접수 시작 " + g.open + ")" : ""),
       "· 신청 방법: " + (g.howto || "공고문 참고"),
       "· 문의: " + (g.contact || "공고문 참고"),
       "· 공고 원문: " + g.url,
