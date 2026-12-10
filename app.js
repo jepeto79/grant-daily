@@ -133,6 +133,7 @@
           ? '<a href="' + esc(g.source_url) + '" target="_blank" rel="noopener nofollow">' + esc(g.source || "공고 원문") + "</a>"
           : esc(g.source || "공고 원문")) +
         " · " + esc(g.verified || "") + "</p>" +
+      '<p class="card-more"><a href="g/' + esc(g.id) + '.html">지원 내용 정리 보기 &rsaquo;</a></p>' +
       "</article>";
   }
 
