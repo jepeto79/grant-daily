@@ -1,0 +1,201 @@
+# 💰 지원금줍줍 (grant-daily)
+
+**소상공인·개인사업자·1인 창업·IT/SW 정부지원사업**을 마감 임박순으로 정리하는 정적 사이트입니다.
+서버·DB·빌드 과정이 없어서 **`data/grants.json` 파일만 고치고 push하면 사이트가 바로 바뀝니다.**
+자매 사이트: [퀴즈줍줍](../quiz-daily) (공공기관 퀴즈·앱테크 정답)
+
+```
+grant-daily/
+├─ index.html          화면 뼈대 (SEO·Open Graph·AdSense 자리·뉴스레터 자리)
+├─ style.css           디자인 (모바일 우선 → 760px 이상 2단)
+├─ app.js              grants.json 을 읽어 카드·탭·검색·정렬·D-day·요약 복사 처리
+├─ data/grants.json    ★ 공고 데이터 (여기만 고치면 됩니다)
+├─ assets/og-cover.png  SNS 공유 카드 이미지 (1200×630)
+├─ sitemap.xml         검색엔진용 사이트맵
+├─ robots.txt          크롤링 허용 + 사이트맵 위치
+└─ README.md           이 문서
+```
+
+---
+
+## 1. 처음 한 번만: GitHub 저장소 만들고 Pages 켜기
+
+1. <https://github.com/new> 에서 저장소를 만듭니다.
+   - 이름: `grant-daily`
+   - **Public** (GitHub Pages 무료 조건) / README·.gitignore·license는 추가하지 않아도 됩니다.
+2. 이 폴더 파일을 **저장소 루트**에 올립니다. (`index.html`이 루트에 있어야 합니다.)
+
+   ```bash
+   cd grant-daily
+   git push -u origin main     # 로컬 저장소·origin 은 이미 준비되어 있습니다
+   ```
+
+3. 저장소 → **Settings → Pages**
+   - Source: **Deploy from a branch**
+   - Branch: **main** / 폴더: **/(root)** → **Save**
+4. 1~2분 뒤 `https://jepeto79.github.io/grant-daily/` 에서 열립니다.
+
+> 주소를 바꾸려면 아래 3곳을 함께 고치세요.
+> `index.html`의 `canonical`·`og:url`, `sitemap.xml`의 `<loc>`, `robots.txt`의 `Sitemap:`.
+
+### (선택) 내 도메인 붙이기
+
+저장소에 `CNAME` 파일을 만들고 도메인 한 줄(예: `grant.example.com`)을 적습니다.
+DNS에서 CNAME → `jepeto79.github.io` 로 연결하고, Settings → Pages → Custom domain 에 같은 도메인을 넣습니다.
+
+---
+
+## 2. 매일(또는 주 2~3회) 하는 일: 공고 갱신 → push
+
+1. 새 공고를 찾아 `data/grants.json`의 `grants` 배열에 객체를 추가합니다.
+2. `site.updated_at`을 현재 시각으로 바꿉니다. (화면 상단 "공고 업데이트" 표시에 쓰입니다)
+3. **마감된 공고는 지우지 않아도 됩니다.** 마감일이 지나면 화면에서 자동으로 빠집니다.
+
+   ```bash
+   git add data/grants.json
+   git commit -m "data: 2026-12-11 지원사업 갱신"
+   git push
+   ```
+
+4. 1~2분 뒤 사이트에 반영됩니다. (Pages 캐시로 최대 몇 분 걸릴 수 있습니다)
+
+> **피클에게 맡기는 경우**: "매일 아침 8시에 지원금줍줍 grants.json 갱신해서 push해 줘"라고 하면
+> 예약 작업(scheduled action)으로 같은 흐름을 자동 실행할 수 있습니다.
+> 이때도 아래 3번의 **공고 검증 원칙**을 그대로 지켜야 합니다.
+
+### 공고 객체 형식
+
+```json
+{
+  "id": "anyang-innovation-space-2027",
+  "category": "startup",
+  "region": "경기",
+  "title": "2027년 창업혁신공간 남서부권(안양) 신규 입주기업 모집",
+  "org": "경기도경제과학진흥원(GBSA)",
+  "target": "기술창업 분야 예비창업자 ~ 창업 3년 이내 스타트업",
+  "benefit": "안양 연성대벤처센터 입주. 1인석·2~3인석 무료, 4인실 월 44,000원. 입주 2027.2.1~2028.1.31",
+  "amount_tag": "사무공간 무료",
+  "open": "2026-12-01",
+  "deadline": "2027-01-03",
+  "deadline_time": "23:50",
+  "howto": "경기스타트업플랫폼(gsp.or.kr) 온라인 접수",
+  "contact": "서부창업허브팀 031-830-8661",
+  "url": "https://www.gsp.or.kr/supportProject/UVSD0001.do?sportSeq=6440",
+  "source": "경기스타트업플랫폼 공고",
+  "source_url": "https://www.gsp.or.kr/supportProject/UVSD0001.do?sportSeq=6440",
+  "verified": "2026-12-10 · 경기스타트업플랫폼·K-Startup 공고에서 확인",
+  "tags": ["안양", "입주공간", "보육", "경기"]
+}
+```
+
+| 필드 | 설명 |
+| --- | --- |
+| `id` | 겹치지 않는 값(영문·숫자·하이픈). 카드 앵커(`#grant-…`)로도 쓰입니다. |
+| `category` | `smallbiz`(소상공인) · `startup`(개인사업자·창업) · `tech`(IT·R&D·고용) |
+| `region` | `전국` · `서울` · `경기` 등. 카드 배지로 보이고 **검색에도 걸립니다.** |
+| `target` / `benefit` | 카드에 그대로 노출되는 핵심 요약. **공고문 문구를 사실대로** 줄여 씁니다. |
+| `amount_tag` | 금액 강조 배지. 예: `최대 5억원`, `부스비 70%`, `사무공간 무료` |
+| `open` | 접수 시작일. `최근 등록순` 정렬 기준입니다. |
+| `deadline` / `deadline_time` | 접수 마감일·시각. **D-day 계산·정렬·자동 숨김 기준**입니다. |
+| `url` | "자세히 보기" 링크(공고 원문 또는 온라인 접수 페이지). |
+| `verified` | 언제 무엇을 확인했는지. 독자가 신뢰를 판단하는 근거입니다. |
+
+### 공고 검증 원칙 (신뢰가 이 사이트의 상품입니다)
+
+- **공고 원문 우선**: 기업마당(`bizinfo.go.kr`), K-Startup(`k-startup.go.kr`), 소상공인24(`sbiz24.kr`),
+  지자체·수행기관 공고 상세에서 **대상·지원 내용·마감일**을 직접 확인합니다.
+- **마감 지난 공고는 넣지 않습니다.** 넣어도 화면에서 자동 제외되지만, 데이터가 지저분해집니다.
+- **금액은 공고문 기준으로만** 씁니다. 공고문에 없는 금액은 `amount_tag`를 비우고 `benefit`에
+  "공고문 참조"라고 적습니다. 추측으로 채우지 않습니다.
+- 제목은 **기관 공고명을 그대로** 쓰고, 끝에 이해를 돕는 짧은 설명만 덧붙입니다.
+- 확인한 날짜(`verified`)를 항상 남깁니다.
+
+---
+
+## 3. 광고(Google AdSense) 붙이기
+
+1. <https://adsense.google.com> 에서 사이트(`https://jepeto79.github.io/grant-daily/`)를 등록하고 승인을 받습니다.
+   - 승인 전에 ① 소개·개인정보처리방침·문의 페이지가 있고 ② 글이 충분하며 ③ 꾸준히 갱신되는 것이 유리합니다.
+   - 금융·지원금 주제는 **정책에 민감**합니다. "정부 지원금 대출 보장" 같은 과장 문구를 쓰지 마세요.
+2. `index.html`의 `<head>` 안에 AdSense 스크립트를 넣습니다.
+
+   ```html
+   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+   ```
+
+3. **광고 1 / 광고 2** 주석을 풀고 `ca-pub-…`(게시자 ID)와 `data-ad-slot`(광고 단위 ID)을 채웁니다.
+4. 광고 단위는 **반응형(auto)** 으로 만들면 이 레이아웃에 그대로 맞습니다.
+
+> 광고가 붙기 전에는 점선 자리(placeholder)만 보입니다.
+> 처음 며칠은 광고 없이 트래픽을 만든 뒤 신청하는 편이 승인에 유리합니다.
+
+### 개인정보처리방침
+
+AdSense는 쿠키를 사용하므로 `privacy.html`을 만들어 푸터에 링크하는 것을 권합니다.
+(수집 항목: 접속 로그·쿠키 / 목적: 광고·통계 / 제3자: Google / 거부 방법: 브라우저 쿠키 설정)
+
+---
+
+## 4. 뉴스레터 붙이기
+
+폼과 이메일 검증은 이미 들어 있습니다. **서비스만 골라 연결하면 됩니다.**
+
+| 서비스 | 무료 한도 | 연결 방법 |
+| --- | --- | --- |
+| **Stibee** | 500명까지 무료(국내) | 주소록 → 구독 폼 → form action·input name 복사 |
+| **Buttondown** | 구독자 100명까지 무료 | 대시보드 → Embed → form `action` 주소 복사 |
+| **Mailchimp** | 500명까지 무료 | Audience → Signup forms → Embedded form 코드 |
+
+1. `index.html`의 `newsletterForm` `action`을 서비스 폼 주소로 바꿉니다.
+2. `app.js`의 뉴스레터 submit 핸들러에서 `event.preventDefault()` 줄을 지우면 실제 전송됩니다.
+3. `nlNote` 문구를 "구독 확인 메일을 보냈습니다" 등으로 바꿉니다.
+
+---
+
+## 5. 검색 유입 세팅
+
+1. [Google Search Console](https://search.google.com/search-console) → URL 접두어에 사이트 등록 → 소유 확인.
+2. **Sitemaps**에 `sitemap.xml` 제출.
+3. [네이버 서치어드바이저](https://searchadvisor.naver.com) → 사이트 등록 → `robots.txt` 확인 → 사이트맵 제출.
+4. 색인 요청 후 2~7일이면 "소상공인 지원금", "개인사업자 지원사업" 계열 검색에 잡히기 시작합니다.
+
+### 제목·설명은 주기적으로 손보세요
+
+`index.html`의 `<title>`·`description`에 날짜와 대표 키워드를 넣으면 클릭률이 올라갑니다.
+예: `지원금줍줍 — 소상공인·개인사업자 정부지원금 마감 임박순 (2026.12.11)`
+
+---
+
+## 6. 운영 체크리스트
+
+- [ ] 주 2~3회 `grants.json` 갱신 + `site.updated_at` 수정
+- [ ] 마감 지난 공고가 화면에서 사라졌는지 확인(자동)
+- [ ] 새 공고의 `target`·`benefit`이 공고문과 같은지 대조
+- [ ] 월 1회: 오래된 공고 정리, 광고 수익·방문자 수 확인
+- [ ] 분기 1회: 분야 탭 구성이 실제 독자층과 맞는지 점검
+
+## 7. 지켜야 할 선
+
+- **신청 대행 금지**: 사이트는 정보 제공만 합니다. 방문자 개인정보를 받아 대신 신청하면
+  개인정보·대리신청 이슈가 생깁니다.
+- **금액·기간은 주관 기관 기준**: 모든 카드에 `source_url`과 `verified`를 남깁니다.
+- **저작권**: 공고문 본문·이미지를 그대로 옮기지 말고 사실(대상·금액·기간)만 요약합니다.
+- **사칭 주의 문구 유지**: "지원사업은 신청도 수령도 무료, 수수료 요구는 사기" 안내를 빼지 않습니다.
+- **과장 금지**: "무조건 승인", "누구나 1억" 같은 표현은 넣지 않습니다.
+
+---
+
+## 8. 로컬에서 확인하기
+
+`index.html`을 더블클릭하면 브라우저 보안 정책 때문에 `data/grants.json`을 읽지 못합니다.
+아래처럼 간단한 서버로 엽니다.
+
+```bash
+cd grant-daily
+python3 -m http.server 8000
+# 브라우저에서 http://localhost:8000
+```
+
+## 9. 라이선스
+
+코드(HTML/CSS/JS)는 자유롭게 사용·수정하세요. 각 기관의 상표·공고문 내용은 해당 기관에 있습니다.

@@ -1,0 +1,4 @@
+# 빌드 도구가 없습니다. 데이터만 고쳐 push 하면 됩니다.
+.DS_Store
+Thumbs.db
+*.log
