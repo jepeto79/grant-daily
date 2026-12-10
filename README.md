@@ -18,21 +18,21 @@ grant-daily/
 
 ---
 
-## 1. 처음 한 번만: GitHub 저장소 만들고 Pages 켜기
+## 1. 배포 구조 (이미 설정되어 있습니다)
 
-1. <https://github.com/new> 에서 저장소를 만듭니다.
-   - 이름: `grant-daily`
-   - **Public** (GitHub Pages 무료 조건) / README·.gitignore·license는 추가하지 않아도 됩니다.
-2. 이 폴더 파일을 **저장소 루트**에 올립니다. (`index.html`이 루트에 있어야 합니다.)
+- 작업 브랜치: **`main`** — 여기서 커밋하고 고칩니다.
+- 배포 브랜치: **`gh-pages`** — GitHub Pages 가 이 브랜치를 그대로 서빙합니다.
+  Settings → Pages: Source **Deploy from a branch** / Branch **`gh-pages`** / **`/(root)`**
+- 주소: <https://jepeto79.github.io/grant-daily/>
 
-   ```bash
-   cd grant-daily
-   git push -u origin main     # 로컬 저장소·origin 은 이미 준비되어 있습니다
-   ```
+> 이 저장소는 Pickle의 GitHub 연동에 Pages 관리 권한이 없어서, **`gh-pages` 브랜치를 push 하는 방식**으로
+> Pages가 자동 활성화되었습니다. 같은 이유로 `.github/workflows` 파일은 push 할 수 없습니다(워크플로 권한 없음).
 
-3. 저장소 → **Settings → Pages**
-   - Source: **Deploy from a branch**
-   - Branch: **main** / 폴더: **/(root)** → **Save**
+### 최초 세팅(참고)
+
+1. <https://github.com/new> 에서 **Public** 저장소 `grant-daily` 를 만듭니다.
+2. 이 폴더 파일을 저장소 루트에 올립니다. (`index.html`이 루트에 있어야 합니다.)
+3. `git push origin main` → `git push origin main:gh-pages`
 4. 1~2분 뒤 `https://jepeto79.github.io/grant-daily/` 에서 열립니다.
 
 > 주소를 바꾸려면 아래 3곳을 함께 고치세요.
@@ -54,7 +54,8 @@ DNS에서 CNAME → `jepeto79.github.io` 로 연결하고, Settings → Pages �
    ```bash
    git add data/grants.json
    git commit -m "data: 2026-12-11 지원사업 갱신"
-   git push
+   git push origin main
+   git push origin main:gh-pages    # ★ 이 줄을 빼면 사이트가 바뀌지 않습니다
    ```
 
 4. 1~2분 뒤 사이트에 반영됩니다. (Pages 캐시로 최대 몇 분 걸릴 수 있습니다)
