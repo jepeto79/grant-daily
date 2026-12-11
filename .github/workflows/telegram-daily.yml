@@ -1,0 +1,54 @@
+name: telegram-daily
+
+on:
+  schedule:
+    - cron: "55 23 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "오늘 이미 보냈어도 다시 발송"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-data
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 마감 임박 지원사업 발송
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_FORCE: ${{ inputs.force }}
+        run: |
+          FLAG=""
+          if [ "$TELEGRAM_FORCE" = "true" ]; then FLAG="--force"; fi
+          python3 scripts/telegram_bot.py daily $FLAG
+
+      - name: 발송 상태 커밋
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/subscribers.json data/telegram_state.json
+          if git diff --cached --quiet; then
+            echo "변경 없음 — 커밋하지 않습니다."
+            exit 0
+          fi
+          git commit -m "chore: 텔레그램 발송 상태 갱신"
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin main; then
+              if git push origin HEAD:main; then exit 0; fi
+            else
+              git rebase --abort 2>/dev/null || true
+            fi
+            sleep 5
+          done
+          echo "push 실패 — 다음 실행에서 다시 시도합니다."
