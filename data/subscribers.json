@@ -1,4 +1,11 @@
 {
-  "updated_at": null,
-  "subscribers": []
+  "updated_at": "2026-12-11T19:17:11+09:00",
+  "subscribers": [
+    {
+      "chat_id": 9278964097,
+      "active": true,
+      "joined_at": "2026-12-11T19:17:10+09:00",
+      "last_seen": "2026-12-11T19:17:10+09:00"
+    }
+  ]
 }
