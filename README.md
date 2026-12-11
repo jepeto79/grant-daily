@@ -41,6 +41,8 @@ git push origin main && git push origin main:gh-pages
 1. `data/grants.json`의 공고를 **index.html 안에 정적 HTML로 심습니다.** 자바스크립트를 실행하지 않는 검색로봇(네이버 예티 등)도 대상·지원금·마감일을 읽을 수 있게 하려는 것입니다. (화면에서는 app.js가 그 위에 다시 그립니다 — 사용자에게는 그대로입니다.)
 2. `<title>`·description·JSON-LD 구조화 데이터를 오늘 날짜로 바꿉니다.
 3. `g/{id}.html` 상세 페이지를 만듭니다. **한 번 만든 페이지는 지우지 않습니다.** 공고별 정리 페이지가 검색 유입 자산이 됩니다.
+   - 제목·설명에 지역·사업명·`신청방법·지원금액·마감일` 키워드, 본문에 `h1`과 **신청 전 체크리스트 & 자주 묻는 질문(FAQ)** 을 넣습니다.
+   - `FAQPage`·`BreadcrumbList` JSON-LD를 함께 넣습니다. 문항은 `data/grants.json` 의 실제 값만 씁니다(서류 목록처럼 데이터에 없는 항목은 "공고문에서 확인"으로 안내).
 4. `sitemap.xml`·`feed.xml`을 다시 씁니다.
 
 확인: `python3 build.py --check` (파일을 쓰지 않고 점검만).
