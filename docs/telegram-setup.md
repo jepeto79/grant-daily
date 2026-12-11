@@ -77,15 +77,15 @@
 
 **① 구독자 수집 (10분마다)**
 
-1. <https://github.com/jepeto79/grant-daily/new/main/.github/workflows/telegram-sync.yml> 를 엽니다.
-   (안 열리면 저장소 → Add file → Create new file → 파일 이름에 `.github/workflows/telegram-sync.yml`)
+1. <https://github.com/jepeto79/grant-daily/new/main?filename=.github/workflows/telegram-sync.yml> 를 엽니다.
+   (안 열리면 저장소 → Add file → Create new file → 파일 이름 칸에 `.github/workflows/telegram-sync.yml`)
 2. 내용 칸에 <https://raw.githubusercontent.com/jepeto79/grant-daily/main/docs/workflows/telegram-sync.yml> 의 내용을
    전부 붙여넣습니다. (위 링크가 안 되면 저장소의 `docs/workflows/telegram-sync.yml` 파일 → **Raw** → 전체 복사)
 3. **Commit changes** → Commit directly to the `main` branch.
 
 **② 매일 발송 (08:55 KST)**
 
-1. <https://github.com/jepeto79/grant-daily/new/main/.github/workflows/telegram-daily.yml>
+1. <https://github.com/jepeto79/grant-daily/new/main?filename=.github/workflows/telegram-daily.yml>
 2. <https://raw.githubusercontent.com/jepeto79/grant-daily/main/docs/workflows/telegram-daily.yml> 의 내용을 붙여넣기
 3. **Commit changes**
 
