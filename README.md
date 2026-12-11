@@ -9,8 +9,13 @@ grant-daily/
 ├─ index.html          화면 뼈대 (SEO·Open Graph·AdSense 자리·뉴스레터 자리)
 ├─ style.css           디자인 (모바일 우선 → 760px 이상 2단)
 ├─ app.js              grants.json 을 읽어 카드·탭·검색·정렬·D-day·요약 복사 처리
-├─ build.py            ★ 정적 SEO 빌드: 목록을 HTML에 심고, 공고 상세 페이지·sitemap·RSS 생성
+├─ build.py            ★ 정적 SEO 빌드: 목록을 HTML에 심고, 공고 상세 페이지·sitemap·RSS·텔레그램 구독 배너 생성
 ├─ data/grants.json    ★ 공고 데이터 (여기만 고치면 됩니다)
+├─ scripts/telegram_bot.py  텔레그램 구독 수집·매일 발송 (표준 라이브러리만)
+├─ docs/telegram-setup.md   텔레그램 알림 켜는 순서 (BotFather → Secret → 워크플로 → 버튼)
+├─ docs/workflows/     GitHub 웹에 붙여넣을 워크플로 2개 (sync·daily)
+├─ data/subscribers.json    구독자 명단 (chat_id·활성 여부만, 워크플로가 커밋)
+├─ data/telegram_state.json getUpdates offset·마지막 발송일
 ├─ g/                  공고별 상세 페이지 (build.py가 생성, 날짜별로 쌓임)
 ├─ about.html          사이트 소개 (애드센스 심사에 필요한 소개·운영 원칙)
 ├─ privacy.html        개인정보처리방침
@@ -42,6 +47,27 @@ git push origin main && git push origin main:gh-pages
 
 ---
 
+## 텔레그램 무료 알림 (지금 먼저 키우는 채널)
+
+유료 결제 없이, 서버 없이 **GitHub Actions 두 개**로 돌아갑니다. 지금 상태는 "토큰만 넣으면 바로 발송"입니다.
+
+```bash
+python3 scripts/telegram_bot.py --dry-run     # 토큰 없이 보낼 메시지 미리보기
+python3 scripts/telegram_bot.py sync          # 새 구독자(/start) 수집 · /stop 해지 처리
+python3 scripts/telegram_bot.py daily         # 활성 구독자에게 마감 임박 8건 발송
+python3 scripts/telegram_bot.py whoami        # 봇이 맞는지 확인 (TELEGRAM_BOT_TOKEN 필요)
+```
+
+- 스케줄: `telegram-sync` 10분마다 / `telegram-daily` 매일 08:55 KST(UTC 23:55)
+- 토큰은 **환경변수 `TELEGRAM_BOT_TOKEN`(= Actions Secret)으로만** 읽습니다. 없으면 "미설정" 로그만 남기고 정상 종료합니다.
+- 사이트 상단 배너 링크: `TELEGRAM_BOT_URL` 환경변수 또는 `data/grants.json` 의 `site.telegram_bot_url`.
+  둘 다 비어 있으면 링크를 지어내지 않고 "텔레그램 알림 준비 중" 버튼으로 표시됩니다.
+- ⚠️ `.github/workflows/` 파일은 이 저장소의 Pickle GitHub 연동 권한으로는 **push 가 거부**됩니다. 그래서 워크플로 원본을
+  `docs/workflows/` 에 두고, GitHub 웹에서 `.github/workflows/telegram-sync.yml`·`telegram-daily.yml` 로 한 번 만들어 주셔야 합니다.
+  자세한 순서와 복사할 링크: **[docs/telegram-setup.md](docs/telegram-setup.md)**
+
+---
+
 ## 1. 배포 구조 (이미 설정되어 있습니다)
 
 - 작업 브랜치: **`main`** — 여기서 커밋하고 고칩니다.
@@ -51,6 +77,8 @@ git push origin main && git push origin main:gh-pages
 
 > 이 저장소는 Pickle의 GitHub 연동에 Pages 관리 권한이 없어서, **`gh-pages` 브랜치를 push 하는 방식**으로
 > Pages가 자동 활성화되었습니다. 같은 이유로 `.github/workflows` 파일은 push 할 수 없습니다(워크플로 권한 없음).
+> 텔레그램 알림용 워크플로 2개는 `docs/workflows/` 에 원본을 두고, GitHub 웹에서 한 번 만들어 주셔야 합니다
+> → [docs/telegram-setup.md](docs/telegram-setup.md) 3단계.
 
 ### 최초 세팅(참고)
 
@@ -163,6 +191,8 @@ AdSense는 쿠키를 사용하므로 `privacy.html`을 만들어 푸터에 링�
 
 ## 4. 뉴스레터 붙이기
 
+> 지금은 이메일 뉴스레터 대신 **텔레그램 무료 알림**을 쓰고 있습니다(위 섹션). 아래는 나중에 이메일도 붙일 때 참고하세요.
+
 폼과 이메일 검증은 이미 들어 있습니다. **서비스만 골라 연결하면 됩니다.**
 
 | 서비스 | 무료 한도 | 연결 방법 |
@@ -194,6 +224,7 @@ AdSense는 쿠키를 사용하므로 `privacy.html`을 만들어 푸터에 링�
 ## 6. 운영 체크리스트
 
 - [ ] 주 2~3회 `grants.json` 갱신 + `site.updated_at` 수정
+- [ ] 텔레그램 구독자 수 확인: `python3 -c "import json;d=json.load(open('data/subscribers.json'));print(sum(1 for s in d['subscribers'] if s.get('active')),'명 활성')"`
 - [ ] 마감 지난 공고가 화면에서 사라졌는지 확인(자동)
 - [ ] 새 공고의 `target`·`benefit`이 공고문과 같은지 대조
 - [ ] 월 1회: 오래된 공고 정리, 광고 수익·방문자 수 확인

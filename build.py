@@ -18,6 +18,7 @@
 """
 import html
 import json
+import os
 import re
 import sys
 from datetime import date, datetime, timedelta, timezone
@@ -262,6 +263,45 @@ def card(item):
     return quiz_card(item) if SITE.kind == "quiz" else grant_card(item)
 
 
+# ---------------------------------------------------------------- 텔레그램 구독 배너
+# 봇을 만든 뒤 이 값을 채우면 index.html 의 구독 버튼이 활성화됩니다.
+#   1) 빌드할 때 환경변수로:  TELEGRAM_BOT_URL=https://t.me/내봇아이디 python3 build.py
+#   2) 저장소에 남기려면 data/grants.json 의 site 에 "telegram_bot_url": "https://t.me/내봇아이디" 추가
+# 값을 모르는 상태에서는 링크를 지어내지 않고 '준비 중' 버튼으로 둡니다.
+def telegram_bot_url():
+    url = (os.environ.get("TELEGRAM_BOT_URL") or "").strip()
+    if not url:
+        url = str((SITE.raw.get("site") or {}).get("telegram_bot_url") or "").strip()
+    return url
+
+
+def subscribe_banner():
+    url = telegram_bot_url()
+    if url:
+        cta = ('<a class="subscribe-btn" href="%s" target="_blank" rel="noopener">'
+               "텔레그램에서 구독하기</a>" % esc(url))
+        extra = ""
+    else:
+        cta = ('<span class="subscribe-btn subscribe-btn--soon" aria-disabled="true">'
+               "텔레그램 알림 준비 중</span>")
+        extra = " 알림 채널을 준비하고 있습니다. 그동안은 이 페이지에서 매일 확인하세요."
+    note = ("구독하면 텔레그램 chat_id 하나만 저장하고, /stop 을 보내면 "
+            "바로 발송이 멈춥니다. 이름·전화번호는 받지 않습니다.")
+    lines = [
+        "  <!-- SUBSCRIBE:START — build.py가 다시 그립니다. 손으로 \uace0치지 마세요.",
+        "       버튼 링크: TELEGRAM_BOT_URL 환경변수 또는 data/grants.json 의 site.telegram_bot_url 에",
+        "       https://t.me/<봇아이디> 를 넣고 python3 build.py 를 다시 실행하면 활성화됩니다. -->",
+        '  <aside class="subscribe" aria-label="텔레그램 무료 알림">',
+        '    <p class="subscribe-title">📨 매일 아침 텔레그램으로 받기</p>',
+        '    <p class="subscribe-text">마감이 가까운 지원사업만 골라 매일 오전 9시에 보내 드립니다. 무료입니다.%s</p>' % extra,
+        "    %s" % cta,
+        '    <p class="subscribe-note">%s</p>' % note,
+        "  </aside>",
+        "  <!-- SUBSCRIBE:END -->",
+    ]
+    return "\n".join(lines)
+
+
 # ---------------------------------------------------------------- index.html
 def build_index():
     path = ROOT / "index.html"
@@ -348,6 +388,14 @@ def build_index():
     html_text = re.sub(
         r'<p class="lead" id="lead">.*?</p>',
         lambda m: '<p class="lead" id="lead">%s</p>' % esc(lead),
+        html_text,
+        count=1,
+        flags=re.S,
+    )
+
+    html_text = re.sub(
+        r"  <!-- SUBSCRIBE:START.*?<!-- SUBSCRIBE:END -->",
+        lambda m: subscribe_banner(),
         html_text,
         count=1,
         flags=re.S,
@@ -764,4 +812,5 @@ if __name__ == "__main__":
     print("[%s] %s" % (TODAY.isoformat(), SITE.name))
     print("  제목: %s" % title)
     print("  현재 노출 %d건 · 상세 페이지 신규/갱신 %d개 · 사이트맵 URL %d개 · RSS %d건" % (n, written, urls, feeds))
+    print("  텔레그램 구독 버튼: %s" % (telegram_bot_url() or "준비 중(링크 미설정)"))
     print("  확인: %s  (정적 카드가 HTML에 들어갔는지 브라우저 '페이지 소스 보기'로 확인)" % SITE.base)
