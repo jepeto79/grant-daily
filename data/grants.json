@@ -2,10 +2,10 @@
   "site": {
     "name": "지원금줍줍",
     "url": "https://jepeto79.github.io/grant-daily/",
-    "updated_at": "2026-12-17T09:05:00+09:00",
-    "checked_at": "2026-12-17",
+    "updated_at": "2026-12-18T09:03:28+09:00",
+    "checked_at": "2026-12-18",
     "telegram_bot_url": "https://t.me/grant_daily_bot",
-    "notice": "2026년 12월 17일 기준으로 접수 중인 공고만 실렸습니다. 각 항목의 대상·지원내용·마감일을 기업마당(bizinfo.go.kr)·K-Startup·소상공인24·지자체 공고 원문에서 확인했으며, 확인한 날짜는 카드 하단에 적혀 있습니다. 신청 전 공고 원문을 한 번 더 확인하세요."
+    "notice": "2026년 12월 18일 기준으로 접수 중인 공고만 실렸습니다. 각 항목의 대상·지원내용·마감일을 기업마당(bizinfo.go.kr)·K-Startup·소상공인24·지자체 공고 원문에서 확인했으며, 확인한 날짜는 카드 하단에 적혀 있습니다. 신청 전 공고 원문을 한 번 더 확인하세요."
   },
   "grants": [
     {
@@ -511,31 +511,6 @@
       ]
     },
     {
-      "id": "seodaemun-youth-center-2027-1h",
-      "category": "startup",
-      "region": "서울",
-      "title": "서대문청년창업센터 2027년 상반기 입주기업 모집",
-      "org": "서울특별시 서대문구청 청년정책과",
-      "target": "대표자가 만 39세 이하인 청년창업기업·예비청년창업자 또는 사회연대경제기업((예비)사회적기업·협동조합·마을기업·자활기업 등). 모집분야는 건강돌봄(취약계층 의료·돌봄), 4차산업(AI·IoT 등 디지털 융복합), 골목상권(지역경제·문화 활성화), 기타 혁신·창의 기업",
-      "benefit": "가좌역 독립실 2개소(25.03㎡·30.57㎡), 본관 2층 코워킹 4석(1개 기업 1~4석 신청 가능), 스마트오피스(가상공간) 3개소. 청년창업·사회적기업 기준 연 임대료가 코워킹 1석 90,970원, 가좌역 102호 125,440원·105호 151,570원(일반기업은 4~5배). 관리비 1인당 월 23,000원·전기 실비, 연 임대료 일시선납. 입주기간 최장 3년(연 단위 성과평가). 사무공간·회의실·교육장 제공, 창업교육·컨설팅·네트워킹·홍보·정보 제공",
-      "amount_tag": "연 9만원~15만원",
-      "open": "2026-12-11",
-      "deadline": "2026-12-17",
-      "deadline_time": "18:00",
-      "howto": "제출서류 11종을 순서대로 하나의 PDF로 통합해 이메일(rotc5000@sdm.go.kr)로 제출, 파일명 '2027년 서대문청년창업센터 입주신청_기업명'. 1차 서류(적격)심사 12.18 → 2차 대면심사(PT·질의응답) 12.23 → 최종 결과 12.29 발표",
-      "contact": "서대문청년창업센터 02-3140-8046 / rotc5000@sdm.go.kr (센터 블로그 blog.naver.com/sdm_ysc)",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=179972",
-      "source": "K-Startup 공고(서울특별시 서대문구 공고 제2026-1720호)",
-      "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=179972",
-      "verified": "2026-12-14 · K-Startup 공고 본문에서 신청자격·입주비용·심사일정 확인",
-      "tags": [
-        "입주공간",
-        "청년창업",
-        "서울",
-        "코워킹"
-      ]
-    },
-    {
       "id": "yecheon-smallbiz-2027",
       "category": "smallbiz",
       "region": "경북",
@@ -989,6 +964,181 @@
         "R&D",
         "세제",
         "고용안정"
+      ]
+    },
+    {
+      "id": "chungbuk-village-enterprise-2027",
+      "category": "startup",
+      "region": "충북",
+      "title": "[충북] 2027년 마을기업 육성사업 모집",
+      "org": "충청북도",
+      "target": "예비·신규(1회차)·재지정(2회차)·고도화(3회차) 마을기업. 예비 마을기업은 5인 이상 참여하는 비법인 공동체도 신청할 수 있고, 신규·재지정·고도화는 의무교육을 이수하고 지정요건을 갖춘 마을기업이 대상",
+      "benefit": "예비마을기업은 사업비 미지원, 신규 5천만원·재지정 3천만원·고도화 2천만원 지원 + 마을기업 교육·상담·컨설팅",
+      "amount_tag": "최대 5천만원",
+      "open": "2026-12-21",
+      "deadline": "2026-12-31",
+      "deadline_time": "",
+      "howto": "법인 소재지 관할 시·군 마을기업 담당부서로 방문 접수",
+      "contact": "충청북도 경제통상국 소상공인정책과 043-220-2575 / 충북사회적경제센터 043-222-9001",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128447",
+      "source": "기업마당 공고(충청북도)",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128447",
+      "verified": "2026-12-18 · 기업마당 공고 본문에서 대상·지원금·접수기간 확인",
+      "tags": [
+        "마을기업",
+        "공동체",
+        "충북",
+        "사업비"
+      ]
+    },
+    {
+      "id": "incheon-physical-ai-2026",
+      "category": "tech",
+      "region": "인천",
+      "title": "[인천] 2026년 피지컬 AI 모사·가상환경 실증 지원사업",
+      "org": "인천테크노파크",
+      "target": "인천 관내에서 피지컬 AI 모사(시뮬레이션)·가상환경 실증 수요가 있는 기업",
+      "benefit": "모사환경 실증 지원, 가상환경 실증 지원, 공통으로 AI 모델 재학습 지원(세부 지원 규모·기간은 공고문 참조)",
+      "amount_tag": "실증·재학습 지원",
+      "open": "2026-12-16",
+      "deadline": "2026-12-31",
+      "deadline_time": "",
+      "howto": "BizOK에서 온라인 신청한 뒤 관련 제출서류를 담당자 이메일(mw@itp.or.kr)로 제출",
+      "contact": "인천테크노파크 AI혁신센터 032-714-9863 / mw@itp.or.kr",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128438",
+      "source": "기업마당 공고(인천광역시)",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128438",
+      "verified": "2026-12-18 · 기업마당 공고 본문에서 대상·지원내용·접수기간 확인",
+      "tags": [
+        "피지컬AI",
+        "실증",
+        "인천",
+        "AI"
+      ]
+    },
+    {
+      "id": "daejeon-deeptech-roadmap-2026",
+      "category": "startup",
+      "region": "대전",
+      "title": "[대전] 2026년 창업도시 프로젝트 딥테크 융합기술사업화 로드맵 프로그램",
+      "org": "대전창조경제혁신센터",
+      "target": "대전지역 정부출연연구기관·대학에서 공공기술을 이전받은 창업기업 중 추가 기술 도입·융합기술 사업화 수요가 있고 연구기관 추천을 받은 기업",
+      "benefit": "IP-BM 진단 보고서, 기술이전 가이드, BM 고도화 가이드, 융합기술 R&D 로드맵 지원 — 기술·권리 공백 분석, 융합 공공기술 발굴·이전 매칭, 투자유치(IR) 자료 보완, 후속 사업화 지원사업 연계",
+      "amount_tag": "IP-BM 진단·R&D 로드맵",
+      "open": "2026-12-16",
+      "deadline": "2027-01-13",
+      "deadline_time": "",
+      "howto": "연구기관 추천을 받은 뒤 담당자 이메일(csmin@ccei.kr)로 신청서 제출",
+      "contact": "대전창조경제혁신센터 창업도시본부 지역협력혁신 042-385-0625 / csmin@ccei.kr",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128445",
+      "source": "기업마당 공고(대전광역시)",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128445",
+      "verified": "2026-12-18 · 기업마당 공고 본문에서 대상·지원내용·접수기간 확인",
+      "tags": [
+        "딥테크",
+        "기술사업화",
+        "대전",
+        "IR"
+      ]
+    },
+    {
+      "id": "gyeongju-golden-startup-2026-2",
+      "category": "startup",
+      "region": "경북",
+      "title": "[경북] 경주시 2026년 2차 청년 新골든 창업특구 6차년도 참여자(팀) 추가모집",
+      "org": "경주시 · 한국수력원자력",
+      "target": "주민등록상 주소지가 경주시인 (예비)창업 청년. 개인은 만 19~39세(2007~1987년생), 팀은 대표자가 청년이고 팀원 50% 이상이 청년으로 구성된 팀",
+      "benefit": "원도심 내 청년창업 지원 팀당 최대 3,000만원 — 홍보비·원재료 구매, 창업공간 인테리어, 창업에 직접 필요한 기계·장비 구입 등",
+      "amount_tag": "최대 3천만원",
+      "open": "2026-12-11",
+      "deadline": "2026-12-31",
+      "deadline_time": "",
+      "howto": "신청서 등 제출서류를 이메일(godo1539@naver.com)로 접수. 메일·첨부 제목은 '[2026_新골든 창업특구 조성사업 6차년도 2차 사업지원_성명]'",
+      "contact": "경주시청년센터 070-8806-9213 / 054-760-4131-5656 / godo1539@naver.com",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128437",
+      "source": "기업마당 공고(경상북도)",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128437",
+      "verified": "2026-12-18 · 기업마당 공고 본문에서 자격·지원한도·접수방법 확인",
+      "tags": [
+        "청년창업",
+        "경주",
+        "원도심",
+        "최대3천만원"
+      ]
+    },
+    {
+      "id": "gyeongbuk-digital-foundation-2028",
+      "category": "tech",
+      "region": "경북",
+      "title": "[경북] 2028년 지역디지털기초체력지원사업 지역디지털기업성장지원 신규지원과제 모집",
+      "org": "포항테크노파크(경북AI혁신본부)",
+      "target": "Track1(지역SW서비스사업화지원)은 경북 도내 강소디지털기업·초기스타트업, Track2(지역선도기업사업화지원)는 도내 예비선도기업 요건을 충족하는 SW사업자. 포항테크노파크를 주관기관으로 참여기관과 컨소시엄을 구성해 신청",
+      "benefit": "Track1은 과제기획부터 서비스·테스트 현장적용·SW품질 검증·고도화·수출까지 단계별 맞춤 지원, Track2는 기술고도화·국내외 마케팅·테스트·기술경영 컨설팅·투자유치 등 자율형 맞춤 지원",
+      "amount_tag": "과제별 맞춤지원",
+      "open": "2026-12-16",
+      "deadline": "2027-01-18",
+      "deadline_time": "",
+      "howto": "포항테크노파크 온라인 접수(공고문의 과제신청서·컨소시엄 구성 요건 확인)",
+      "contact": "경북AI혁신본부 AI전략기획팀 054-223-2189 / hadove02@ptp.or.kr",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128440",
+      "source": "기업마당 공고(중소벤처기업부 · 포항테크노파크)",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128440",
+      "verified": "2026-12-18 · 기업마당 공고 본문에서 트랙별 대상·지원내용·접수기간 확인",
+      "tags": [
+        "지역SW",
+        "디지털",
+        "경북",
+        "컨소시엄"
+      ]
+    },
+    {
+      "id": "patent-voucher-19-2026",
+      "category": "tech",
+      "region": "전국",
+      "title": "2026년 특허출원·등록 비용 바우처 지원사업 19차(하반기 12차)",
+      "org": "(사)한국중소기업발전협회",
+      "target": "스타트업·중소기업·1인기업·예비창업자(사업자등록증은 예비창업자만 미제출 가능)",
+      "benefit": "특허 등록 1건에 대한 비용 지원. 서류심사와 전화 인터뷰로 선정. 중소벤처기업부·창업진흥원이 아닌 민간(협회) 지원사업으로 신청부터 관리까지 협회가 담당",
+      "amount_tag": "특허 1건",
+      "open": "2026-12-16",
+      "deadline": "2026-12-31",
+      "deadline_time": "19:00",
+      "howto": "K-Startup 공고의 온라인 접수 링크로 신청(참가신청서·개인정보활용 동의서·사업자등록증·회사소개서·사업계획·IR 자료 등)",
+      "contact": "(사)한국중소기업발전협회 인증지원사업부 지식재산위원회 02-858-3411 / ip@ceo-korea.org",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&id=179996",
+      "source": "K-Startup 공고((사)한국중소기업발전협회)",
+      "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&id=179996",
+      "verified": "2026-12-18 · K-Startup 공고 본문에서 대상·지원내용·마감시각 확인",
+      "tags": [
+        "특허",
+        "지식재산",
+        "1인기업",
+        "바우처"
+      ]
+    },
+    {
+      "id": "gangwon-online-marketing-2-2026",
+      "category": "smallbiz",
+      "region": "강원",
+      "title": "[강원] 2026년 2차 해외 온라인 마케팅 지원 참가기업 모집(베트남권)",
+      "org": "강원특별자치도경제진흥원",
+      "target": "사업자등록증·공장등록증상 강원특별자치도에 본사 또는 공장이 있는 중소기업으로, 사업 결과·실적을 증빙할 수 있는 업체",
+      "benefit": "글로벌 SNS 플랫폼 광고·마케팅, 해외 인플루언서 활용 마케팅, 쇼피 등 온라인몰 입점 홍보 지원",
+      "amount_tag": "온라인 마케팅 지원",
+      "open": "2026-12-16",
+      "deadline": "2026-12-23",
+      "deadline_time": "",
+      "howto": "강원특별자치도 수출기업서포트에서 온라인 접수. 용량 초과 시 참가신청서만 올리고 나머지 서류는 zip으로 담당자 이메일(jaesub2019@naver.com) 제출",
+      "contact": "강원특별자치도경제진흥원 전략사업부 033-749-3362 / jaesub2019@naver.com",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128439",
+      "source": "기업마당 공고(강원특별자치도)",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128439",
+      "verified": "2026-12-18 · 기업마당 공고 본문에서 대상·지원내용·접수기간 확인",
+      "tags": [
+        "수출",
+        "온라인마케팅",
+        "베트남",
+        "강원"
       ]
     }
   ]
