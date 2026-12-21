@@ -2,10 +2,10 @@
   "site": {
     "name": "지원금줍줍",
     "url": "https://jepeto79.github.io/grant-daily/",
-    "updated_at": "2026-12-20T09:05:00+09:00",
-    "checked_at": "2026-12-20",
+    "updated_at": "2026-12-21T09:05:00+09:00",
+    "checked_at": "2026-12-21",
     "telegram_bot_url": "https://t.me/grant_daily_bot",
-    "notice": "2026년 12월 20일 기준으로 접수 중인 공고만 실렸습니다. 각 항목의 대상·지원내용·마감일을 기업마당(bizinfo.go.kr)·K-Startup·소상공인24·지자체 공고 원문에서 확인했으며, 확인한 날짜는 카드 하단에 적혀 있습니다. 신청 전 공고 원문을 한 번 더 확인하세요."
+    "notice": "2026년 12월 21일 기준으로 접수 중인 공고만 실렸습니다. 각 항목의 대상·지원내용·마감일을 기업마당(bizinfo.go.kr)·K-Startup·소상공인24·지자체 공고 원문에서 확인했으며, 확인한 날짜는 카드 하단에 적혀 있습니다. 신청 전 공고 원문을 한 번 더 확인하세요."
   },
   "grants": [
     {
@@ -383,31 +383,6 @@
         "가산",
         "보육",
         "서울"
-      ]
-    },
-    {
-      "id": "kau-bi-2026-winter",
-      "category": "startup",
-      "region": "경기",
-      "title": "한국항공대학교 창업보육센터 신규 입주기업 모집",
-      "org": "한국항공대학교 산학협력단 창업보육센터",
-      "target": "예비창업자(입주일부터 3개월 내 센터로 사업자등록 가능) 또는 공고일 기준 창업 5년 이내 개인·법인사업자(입주 1개월 내 센터로 이전 등록). 법령상 창업제외 업종, 공해 유발 업종, 국세·지방세 체납자, 신용불량자는 제외",
-      "benefit": "경기도 고양시 항공대학로 76 센터 내 6개사(9·10·15·18·20평) 모집. 월 보육부담금 평당 44,000원(VAT 포함)으로 9평이면 월 39만 6천원. 입주는 1년 단위 계약 후 평가를 거쳐 최대 2년 연장. 화상회의실·세미나실 무료, 인터넷 전용선 무료, 분야별 전문교육·입주기업 네트워킹, 대학도서관 이용·주차권·헬스장 할인",
-      "amount_tag": "평당 4.4만원/월",
-      "open": "2026-12-08",
-      "deadline": "2026-12-20",
-      "deadline_time": "23:59",
-      "howto": "입주신청서·사업계획서·대표자 주민등록등본·개인정보동의서 등을 이메일(bi@kau.ac.kr)로 접수. 서류 심사 후 선정",
-      "contact": "한국항공대학교 창업보육센터 02-300-0402 / bi@kau.ac.kr",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=179983",
-      "source": "K-Startup 공고",
-      "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=179983",
-      "verified": "2026-12-13 · K-Startup 공고 본문에서 확인",
-      "tags": [
-        "창업보육센터",
-        "입주공간",
-        "고양",
-        "경기"
       ]
     },
     {
