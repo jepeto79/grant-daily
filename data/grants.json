@@ -2,10 +2,10 @@
   "site": {
     "name": "지원금줍줍",
     "url": "https://jepeto79.github.io/grant-daily/",
-    "updated_at": "2026-12-22T09:15:00+09:00",
-    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-23T09:20:00+09:00",
+    "checked_at": "2026-12-23",
     "telegram_bot_url": "https://t.me/grant_daily_bot",
-    "notice": "2026년 12월 22일 기준으로 접수 중인 공고만 실렸습니다. 각 항목의 대상·지원내용·마감일을 기업마당(bizinfo.go.kr)·K-Startup·소상공인24·지자체 공고 원문에서 확인했으며, 확인한 날짜는 카드 하단에 적혀 있습니다. 신청 전 공고 원문을 한 번 더 확인하세요."
+    "notice": "2026년 12월 23일 기준으로 접수 중인 공고만 실렸습니다. 각 항목의 대상·지원내용·마감일을 기업마당(bizinfo.go.kr)·K-Startup·소상공인24·지자체 공고 원문에서 확인했으며, 확인한 날짜는 카드 하단에 적혀 있습니다. 신청 전 공고 원문을 한 번 더 확인하세요."
   },
   "grants": [
     {
@@ -157,31 +157,6 @@
         "IT",
         "AI",
         "일본"
-      ]
-    },
-    {
-      "id": "dmea-2027",
-      "category": "tech",
-      "region": "전국",
-      "title": "2027년 독일 디지털헬스케어 전시회(DMEA 2027) 수출컨소시엄 한국관",
-      "org": "중소벤처기업부 · 대구경북첨단의료산업진흥재단(케이메디허브)",
-      "target": "중소기업기본법상 중소기업 중 디지털헬스케어 분야 제품·솔루션 보유 기업",
-      "benefit": "부스 임차료·등록비·장치비 70%(1부스 약 9㎡ 기준), 전시품 운송비. 사전교육·바이어 매칭·현지 통역·한국관 디렉토리·SNS 홍보·사후 상담",
-      "amount_tag": "부스비 70%",
-      "open": "2026-12-10",
-      "deadline": "2026-12-22",
-      "deadline_time": "",
-      "howto": "중소기업 해외전시포털(smes.go.kr/sme-expo)에서 온라인 접수",
-      "contact": "케이메디허브 글로벌커뮤니케이션팀 053-790-5181",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128339",
-      "source": "기업마당 공고",
-      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128339",
-      "verified": "2026-12-10 · 기업마당 공고 본문에서 확인",
-      "tags": [
-        "해외전시",
-        "디지털헬스케어",
-        "수출",
-        "독일"
       ]
     },
     {
@@ -1067,31 +1042,6 @@
       ]
     },
     {
-      "id": "jongno-youth-startup-center-2027",
-      "category": "startup",
-      "region": "서울",
-      "title": "2027년도 종로청년창업센터 입주기업 모집",
-      "org": "종로구청 · 성균관대학교 창업지원단",
-      "target": "공고일(2026.12.8) 기준 업력 7년 미만(신산업 분야 10년 미만), 대표자 만 39세 이하 창업기업(개인·법인). 공동대표는 전원 39세 이하. 금융·보험업, 부동산업, 숙박·음식점업 등 창업 제외 업종 불가",
-      "benefit": "서울 종로구 새문안로 41 종로청년창업센터 2~3층 20개 팀(독립실 14실, 공유 좌석 6팀). 입주 2027.1.25~2027.12.31, 사무실 보증금·월 임대료·관리비 전액 지원 + 복합기·정수기·냉장고·책상 등 기자재, 단독 회의룸·공용 미팅공간, 산학교수 비즈니스 액셀러레이팅",
-      "amount_tag": "사무실 임차료 전액",
-      "open": "2026-12-08",
-      "deadline": "2026-12-22",
-      "deadline_time": "16:00",
-      "howto": "온라인 접수(공고 링크). 1차 서류심사 후 2차 발표심사(대표자 직접 발표, 팀당 발표 5분·질의응답 3분)",
-      "contact": "성균관대학교 창업지원단 02-2148-2319 / hyunji.yun@skku.edu",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=180008",
-      "source": "K-Startup 공고",
-      "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=180008",
-      "verified": "2026-12-19 · K-Startup 공고 본문에서 대상·지원내용·접수기간 확인",
-      "tags": [
-        "청년창업",
-        "입주공간",
-        "종로",
-        "서울"
-      ]
-    },
-    {
       "id": "dongguk-bi-seoul-2026",
       "category": "startup",
       "region": "서울",
@@ -1614,6 +1564,204 @@
         "액셀러레이팅",
         "서귀포",
         "제주"
+      ]
+    },
+    {
+      "id": "standard-patent-2027",
+      "category": "tech",
+      "region": "전국",
+      "title": "2027년 표준특허 창출지원 사업 시행계획 공고",
+      "org": "지식재산처 · 한국특허전략개발원",
+      "target": "국제표준 관련 연구개발·표준화 활동을 수행하고 있는 중소·중견기업, 대학·공공연 및 협회·공사",
+      "benefit": "표준·특허 분석 및 표준특허 창출전략 지원 — 일반현황 분석(보유특허·기술동향), 표준화 기구별 표준화 동향 분석·표준문서 분석, 표준화 기구 회원 보유특허·기 선언 표준특허·각국 기고 표준안 관련 특허 분석, 표준특허 창출을 위한 R&D 방향·특허 설계·출원·보정 전략·기고 전략 컨설팅",
+      "amount_tag": "표준특허 컨설팅",
+      "open": "2026-12-21",
+      "deadline": "2027-01-18",
+      "deadline_time": "",
+      "howto": "IP-R&D 사업관리시스템(biz.kista.re.kr) 온라인 접수",
+      "contact": "한국특허전략개발원 표준특허센터 02-3287-4319, 4349 / 지식재산처 지식재산창출활용과 042-481-5406",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128497",
+      "source": "기업마당 공고(지식재산처)",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128497",
+      "verified": "2026-12-23 · 기업마당 공고 본문에서 대상·지원내용·접수기간 확인",
+      "tags": [
+        "표준특허",
+        "특허",
+        "컨설팅",
+        "R&D"
+      ]
+    },
+    {
+      "id": "growth-engine-5geuk3teuk-2027",
+      "category": "tech",
+      "region": "전국",
+      "title": "2027년 5극3특 성장엔진 사업화 지원사업 신규과제 모집 공고",
+      "org": "중소벤처기업부 · 중소기업기술정보진흥원",
+      "target": "지역주력산업 분야 공동 사업화 역량을 갖춘 중소기업 2개사 이상으로 구성된 컨소시엄(중소기업 외 중견·대기업, 대학, 연구기관, 글로벌 기업, 시험·인증기관 등도 참여 가능)",
+      "benefit": "7개 권역별 사업화 RFP 방향에 해당하는 과제를 컨소시엄이 기획·수행. 과제 수행에 직접 필요한 비용을 네거티브 방식으로 지원 — 컨소시엄당 최대 5억원/년(최대 2년간 10억원 이내)",
+      "amount_tag": "최대 5억원/년",
+      "open": "2027-01-11",
+      "deadline": "2027-01-22",
+      "deadline_time": "",
+      "howto": "중소기업기술개발사업 종합관리시스템(smtech.go.kr) 온라인 접수",
+      "contact": "중소기업 통합콜센터 1357 / 권역별 문의처 공고문 13p 참조",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128493",
+      "source": "기업마당 공고(중소벤처기업부)",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128493",
+      "verified": "2026-12-23 · 기업마당 공고 본문에서 대상·지원내용·접수기간 확인",
+      "tags": [
+        "R&D",
+        "사업화",
+        "컨소시엄",
+        "지역주력산업"
+      ]
+    },
+    {
+      "id": "seoul-impact-track-2027",
+      "category": "startup",
+      "region": "서울",
+      "title": "[서울시립대학교 캠퍼스타운] 2027년 「서울 임팩트 트랙 시스템」 창업경진대회 및 캠퍼스타운 입주기업 모집",
+      "org": "서울시립대학교 창업지원단(캠퍼스타운)",
+      "target": "대표자가 만 39세 이하이며 창업을 준비하는 예비창업자 또는 창업 7년 미만 창업기업(신사업 창업 분야 중소기업은 업력 10년 이하, 외국인 유학생 창업자는 연령제한 제외). 타 대학 서울 앵커 캠퍼스타운 입주中 기업 등은 제외",
+      "benefit": "서울시립대 캠퍼스타운(SI CORE·SI STATION #1·#2, 동대문구) 단독·공유 사무실 제공(입주비·관리비 없음), 사업화 지원을 위한 창업지원금, 창업 교육·멘토링·투자연계·창업박람회·판로개척 연계 프로그램. 입주 2027-03-01~2028-02-28(연장평가로 최대 4년). 선정 평가: 서류 2027-01-06~08, 발표 01-19~22, 결과 01-29",
+      "amount_tag": "사무공간 무료",
+      "open": "2026-12-21",
+      "deadline": "2026-12-27",
+      "deadline_time": "23:59",
+      "howto": "온라인 접수(구글폼 https://forms.gle/qkoVB8svdYFyNRsB6). 참가신청서·사업계획서 등 제출",
+      "contact": "서울시립대학교 캠퍼스타운사업단 02-6490-6705 / campustown@uos.ac.kr",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=180017",
+      "source": "K-Startup 공고",
+      "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=180017",
+      "verified": "2026-12-23 · K-Startup·서울시립대 캠퍼스타운 공고 본문에서 대상·지원내용·접수기간 확인",
+      "tags": [
+        "입주공간",
+        "캠퍼스타운",
+        "창업경진대회",
+        "서울"
+      ]
+    },
+    {
+      "id": "hoseo-seoul-bi-2026",
+      "category": "startup",
+      "region": "서울",
+      "title": "호서대학교 서울창업보육센터 신규입주모집 공고",
+      "org": "호서대학교산학협력단 서울창업보육센터",
+      "target": "예비기술창업자 또는 창업 5년 미만 기업, 3개월 내 창업이 가능한 예비창업자. 입주 후 주사업장을 서울창업보육센터로 이전(필수). 기업부설연구소·연구개발전담부서 단독 입주 가능",
+      "benefit": "서울 서초구 남부순환로 2497(6~9층) 창업보육실 1개실 54㎡(16평)·공용회의실(화상회의실 포함) 이용. 1년 단위 계약, 최대 5년 이내. 입주보증금 20만원/㎡(졸업 시 반환), 월 일반관리비 13,800원/㎡, 시설기본료 3,000원/㎡, 인터넷 38,000원, 무인경비 50,000원, 전기 별도",
+      "amount_tag": "보육실 1실",
+      "open": "2026-12-22",
+      "deadline": "2026-12-24",
+      "deadline_time": "17:00",
+      "howto": "방문 접수(서초구 남부순환로 2497, 6층 601호) 또는 이메일 접수(sbi@hoseo.edu)",
+      "contact": "호서대학교 서울창업보육센터 경영지원실 02-2059-2383~4",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=180022",
+      "source": "K-Startup 공고",
+      "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=180022",
+      "verified": "2026-12-23 · K-Startup 공고 본문에서 대상·지원내용·접수기간 확인",
+      "tags": [
+        "창업보육센터",
+        "입주공간",
+        "서초",
+        "서울"
+      ]
+    },
+    {
+      "id": "skinnocon-tansaeng-2027",
+      "category": "tech",
+      "region": "전국",
+      "title": "SK이노컨소시엄 중소기업 탄소감축 상생협력(탄생) 지원과제 참여 중소기업 모집",
+      "org": "대·중소기업·농어업협력재단 · 임팩트스퀘어(SK이노베이션 컨소시엄)",
+      "target": "탄소감축 기술·제품·서비스를 보유하고 감축효과 정량화 및 외부사업 방법론 개발·개정·확대가 필요한 국내 중소기업·스타트업(중소기업 확인 요건 충족). 아이템 단위 신청, 동일 기업 복수 아이템 가능",
+      "benefit": "1단계 사전진단 컨설팅(15건 내외, 약 2주) 아이템당 220만원 / 2단계 탄소감축 방법론 개발 컨설팅(최대 10건, 약 20개월, 2027-02~2028-09) 아이템당 최대 1억 5,000만원 / 마일스톤 인센티브 — 방법론 정부 최초 제출 시 1,000만원, 최종 등록·승인 시 3,000만원 추가(과제당 최대 4,000만원)",
+      "amount_tag": "최대 1.5억원",
+      "open": "2026-12-22",
+      "deadline": "2027-01-07",
+      "deadline_time": "18:00",
+      "howto": "이메일 접수(skitansaeng@gmail.com). 1차 평가 → 사전진단 → 2차 평가 → 최종 선정·협약",
+      "contact": "임팩트스퀘어 탄생과제 운영사무국 070-4256-0916 / skitansaeng@gmail.com",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=180021",
+      "source": "K-Startup 공고(민간)",
+      "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=180021",
+      "verified": "2026-12-23 · K-Startup 공고 본문에서 대상·지원내용·접수기간 확인",
+      "tags": [
+        "탄소감축",
+        "R&D",
+        "컨설팅",
+        "스타트업"
+      ]
+    },
+    {
+      "id": "sparkclaw-batch-2",
+      "category": "startup",
+      "region": "전국",
+      "title": "[스파크랩] 에이전틱 AI 시대, 1인·소규모 팀 창업가를 위한 프로그램 SparkClaw 2기 모집",
+      "org": "스파크랩",
+      "target": "1인 또는 5인 이하의 AI 창업가 — AI 에이전트를 활용해 실제 제품을 만들고 고객 문제를 푸는 팀. 법인 설립 전 예비창업자·개인사업자, 겸업자도 지원 가능(학력·경력 무관). 역삼역 인근 100% 오프라인 세션(주 1~2회 평일 오후) 참석 가능해야 함",
+      "benefit": "초기 투자 1억원~최대 2억원(TIPS 프로그램 연계, 집중 부트캠프 후 최종 투자 심사 통과팀), AWS·Anthropic Claude·GCP(Gemini)·GitHub 등 AI 크레딧, 100% 오프라인 집중 부트캠프(2027-03-03~04-28), 커뮤니티·밋업. 지원 비용 없음. 일정: 서류 2027-01-04~15, 인터뷰 01-18~02-05, 최종 선발 02-15~19",
+      "amount_tag": "투자 1~2억원",
+      "open": "2026-12-07",
+      "deadline": "2026-12-31",
+      "deadline_time": "23:59",
+      "howto": "스파크클로 홈페이지(sparkclaw.co.kr) 온라인 지원서 작성·제출(데모 영상 포함)",
+      "contact": "스파크랩 배치팀 02-2231-3014 / batch@sparklabs.co.kr",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=180016",
+      "source": "K-Startup 공고(민간)",
+      "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=180016",
+      "verified": "2026-12-23 · K-Startup 공고 본문에서 대상·지원내용·접수기간 확인",
+      "tags": [
+        "AI",
+        "투자",
+        "액셀러레이팅",
+        "1인창업"
+      ]
+    },
+    {
+      "id": "uri-saehuimang-gage-5",
+      "category": "smallbiz",
+      "region": "전국",
+      "title": "[우리금융그룹 지정기탁사업] 청년사업가 도약기반 지원사업 '우리새희망가게' 5차 참여자 모집",
+      "org": "드림메이커스 사회적협동조합(우리금융그룹·사회복지공동모금회 지정기탁)",
+      "target": "전국 만 19~39세 저신용·저소득 청년사업자(개인 명의 사업자등록증 소지자)",
+      "benefit": "사업 안정화 지원금 100만원 지급(30만원 이상 필수 물품 구입), 운영현황 확인을 위한 현장 방문 모니터링(월 1회 무작위 선정). 1차 서류 검토·유선 사전 인터뷰 → 2차 선정심사",
+      "amount_tag": "100만원",
+      "open": "2026-12-21",
+      "deadline": "2027-01-22",
+      "deadline_time": "15:00",
+      "howto": "온라인 플랫폼(모집 포스터 QR) 신청. 참여신청서·자기소개서·건강보험납입증명서·소득금액증명원·신용평가점수 사본·사업자등록증 등 제출",
+      "contact": "드림메이커스 사회적협동조합 070-4154-8736",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=180019",
+      "source": "K-Startup 공고(민간)",
+      "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=180019",
+      "verified": "2026-12-23 · K-Startup 공고 본문에서 대상·지원내용·접수기간 확인",
+      "tags": [
+        "청년사업자",
+        "지원금",
+        "개인사업자"
+      ]
+    },
+    {
+      "id": "startupdaily-pr-2-2026",
+      "category": "startup",
+      "region": "전국",
+      "title": "26년 12월 스타트업 언론 홍보 지원사업 참가사 모집 공고(2차)",
+      "org": "스타트업 데일리",
+      "target": "예비창업자 또는 창업 7년 이내 초기 기업. 이미 배포된 보도자료·동일 내용 재보도, 단순 제품·프로모션 홍보는 제외",
+      "benefit": "스타트업데일리 홈페이지 내 보도자료 게시 지원(별도 비용 없음). 내부 검토 후 문안 교열·배포, 최초 기사 업로드 후 수정 요청 1회 가능. 선정 결과는 4주 이내 홈페이지 확인",
+      "amount_tag": "무료",
+      "open": "2026-12-21",
+      "deadline": "2026-12-31",
+      "deadline_time": "23:59",
+      "howto": "온라인 접수(보도 문안·이미지 제출, 첨부 양식 참조)",
+      "contact": "스타트업데일리 취재부 02-564-0309 / contact@startupdaily.kr",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=180020",
+      "source": "K-Startup 공고(민간)",
+      "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=180020",
+      "verified": "2026-12-23 · K-Startup 공고 본문에서 대상·지원내용·접수기간 확인",
+      "tags": [
+        "언론홍보",
+        "보도자료",
+        "스타트업"
       ]
     }
   ]
