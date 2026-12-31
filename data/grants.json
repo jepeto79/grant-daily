@@ -2,10 +2,10 @@
   "site": {
     "name": "지원금줍줍",
     "url": "https://jepeto79.github.io/grant-daily/",
-    "updated_at": "2026-12-30T09:30:00+09:00",
-    "checked_at": "2026-12-30",
+    "updated_at": "2026-12-31T09:05:00+09:00",
+    "checked_at": "2026-12-31",
     "telegram_bot_url": "https://t.me/grant_daily_bot",
-    "notice": "2026년 12월 30일 기준으로 접수 중인 공고만 실렸습니다. 각 항목의 대상·지원내용·마감일을 기업마당(bizinfo.go.kr)·K-Startup·소상공인24·지자체 공고 원문에서 확인했으며, 확인한 날짜는 카드 하단에 적혀 있습니다. 신청 전 공고 원문을 한 번 더 확인하세요."
+    "notice": "2026년 12월 31일 기준으로 접수 중인 공고만 실렸습니다. 각 항목의 대상·지원내용·마감일을 기업마당(bizinfo.go.kr)·K-Startup·소상공인24·지자체 공고 원문에서 확인했으며, 확인한 날짜는 카드 하단에 적혀 있습니다. 신청 전 공고 원문을 한 번 더 확인하세요."
   },
   "grants": [
     {
@@ -185,32 +185,6 @@
       ]
     },
     {
-      "id": "newgrowth-innovator-2027",
-      "category": "startup",
-      "region": "전국",
-      "title": "2027년 신성장 분야 혁신기업 육성 참여기업 모집",
-      "org": "중소벤처기업부 · 중소벤처기업진흥공단",
-      "target": "「중소기업기본법」 제2조에 따른 중소기업(개인사업자 포함)이면서 최근 3년 매출액 또는 고용인원 연평균 증가율이 5% 이상이거나, AI 기업평가모델(K-ACE·KOGPS·K-TOP Tech-Index) 기준을 충족하는 기업. 신안보(AI·첨단로봇)·제약바이오·기후테크·K-소비재 4개 분야 중 1개만 신청",
-      "benefit": "총 300개사. 성장 디렉터를 배정해 약 3천만원 상당 전문 컨설팅(기업진단·성장전략 보완·성과목표 설정)을 제공하고, 중기부 공통·분야별 특화 지원사업을 전용 물량·우대로 배정. 공통 사업은 수출성장패키지 최대 2.4억원/년, 기술사업화패키지 최대 2억원/년, R&D 보증 최대 100억원 등. 기본 2년, 성과목표 달성 시 3년 추가",
-      "amount_tag": "컨설팅 3천만원",
-      "open": "2026-12-07",
-      "deadline": "2026-12-30",
-      "deadline_time": "18:00",
-      "howto": "온라인 접수 — 기후테크·K-소비재는 중소벤처기업진흥공단(kosmes.or.kr), 신안보·제약바이오는 중소기업기술개발사업 종합관리시스템(smtech.go.kr). 마감일 18:00까지 '제출 완료'된 건만 인정",
-      "contact": "중진공 지역혁신사업처 055-751-9277, 9859 / 중소기업기술정보진흥원 044-300-0538",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128288",
-      "source": "기업마당 공고",
-      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128288",
-      "verified": "2026-12-12 · 기업마당 공고 본문·중기부 공고문(제2026-655호)에서 확인",
-      "tags": [
-        "신성장",
-        "컨설팅",
-        "사업화",
-        "R&D",
-        "AI"
-      ]
-    },
-    {
       "id": "smallbiz-voucher-2026",
       "category": "smallbiz",
       "region": "전국",
@@ -233,31 +207,6 @@
         "바우처",
         "공과금",
         "25만원"
-      ]
-    },
-    {
-      "id": "kea-iot-data-2026",
-      "category": "tech",
-      "region": "전국",
-      "title": "2026년 IoT가전 개발 및 데이터분석 수요기업 모집",
-      "org": "산업통상부 · 한국전자정보통신산업진흥회(KEA)",
-      "target": "IoT 가전·가정용 제품을 개발 중이거나 이미 보유한 기업, 제품 데이터를 활용하고 싶지만 내부 인력이 부족한 기업, AI·데이터 기반 신규 서비스나 사업모델을 고민하는 기업",
-      "benefit": "무상 지원. ① IoT가전 개발·인프라(ESP32 통신모듈 연계, 데이터 수집 인프라 DAMDA) ② 빅데이터 분석모델 개발(분석 환경, 데이터 분석 기획·시나리오) ③ 가전 AI 학습데이터 컨설팅(AI 기능·학습데이터 구축). 상담을 원하면 기업 상황을 검토한 뒤 KEA가 연락",
-      "amount_tag": "무상 기술지원",
-      "open": "2026-12-10",
-      "deadline": "2026-12-30",
-      "deadline_time": "",
-      "howto": "담다폼 온라인 접수. 신청서에 기업 상황과 필요한 지원(개발·분석·컨설팅)을 적으면 검토 후 담당자가 연락",
-      "contact": "KEA 디지털혁신실 02-6388-6111·6112(플랫폼 연계) / 02-6388-6115(데이터 분석)",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128348",
-      "source": "기업마당 공고",
-      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128348",
-      "verified": "2026-12-13 · 기업마당 공고 본문에서 확인",
-      "tags": [
-        "IoT",
-        "데이터분석",
-        "AI",
-        "무상지원"
       ]
     },
     {
@@ -458,32 +407,6 @@
         "공동체",
         "전북",
         "사업비"
-      ]
-    },
-    {
-      "id": "dongjak-cheongseok-office-2027",
-      "category": "startup",
-      "region": "서울",
-      "title": "동작구 청석창업지원센터 공유오피스 입주기업(창업자·예비창업자) 모집",
-      "org": "서울특별시 동작구청",
-      "target": "우수한 사업 아이템을 보유한 예비창업자 또는 창업 7년 이내 기업(개인사업자는 개업연월일, 법인은 법인설립등기일 기준). 모집규모 공유오피스 18석(1인 1석 지정좌석제)",
-      "benefit": "서울 동작구 상도로47바길 54 2층 공유오피스 지정좌석 및 회의실 제공, 컨설팅 등 창업보육 프로그램 지원. 입주 6개월(심의를 거쳐 6개월 연장 가능)",
-      "amount_tag": "공유오피스 18석",
-      "open": "2026-12-14",
-      "deadline": "2026-12-30",
-      "deadline_time": "18:00",
-      "howto": "동작구청 지역경제과(동작구 장승배기로 70, 동작구청 7층) 방문 또는 이메일(2015090256@dongjak.go.kr) 접수",
-      "contact": "동작구 지역경제과 02-820-9322",
-      "url": "https://www.bizinfo.go.kr/biz/bizb/selectBIZB200Detail.do?mvnEntrprsRcritPblancId=MVNP_000000000000902",
-      "source": "기업마당 입주기업 모집공고(동작구청)",
-      "source_url": "https://www.bizinfo.go.kr/biz/bizb/selectBIZB200Detail.do?mvnEntrprsRcritPblancId=MVNP_000000000000902",
-      "verified": "2026-12-17 · 기업마당 입주기업 모집공고 본문에서 대상·지원내용·접수기간 확인",
-      "tags": [
-        "공유오피스",
-        "입주공간",
-        "창업보육",
-        "동작구",
-        "서울"
       ]
     },
     {
@@ -839,32 +762,6 @@
       ]
     },
     {
-      "id": "nowon-youth-store-2026",
-      "category": "startup",
-      "region": "서울",
-      "title": "[서울] 노원구 청년가게 2호점 및 16호점 카페 청년창업자 모집 재공고",
-      "org": "노원구청(서울특별시)",
-      "target": "공고일 현재 만 19~39세 청년. 선정 후 계약기간 동안 청년가게에 상근 전담운영(주 5일 이상·1일 8시간 이상)하고 계약 후 6개월 이내 노원구로 주소지 이전(팀원 전원) 가능해야 함",
-      "benefit": "노원 청년가게 2호점(신규 개점)·16호점 입점 지원. 커피머신·그라인더·쇼케이스·냉장냉동고·제빙기·오븐 등 카페장비 설치 지원, 시설 사용료 50% 감면, 기본형 간판 설치비 50% 지원",
-      "amount_tag": "시설사용료 50% 감면",
-      "open": "2026-12-16",
-      "deadline": "2026-12-30",
-      "deadline_time": "",
-      "howto": "이메일 접수(dapone@nowon.go.kr). 메일 제목 '청년가게_성명'",
-      "contact": "노원구 청년정책과 청년일자리팀 02-2116-7112",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128490",
-      "source": "기업마당 공고(서울특별시 노원구)",
-      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128490",
-      "verified": "2026-12-22 · 기업마당 공고 본문에서 대상·지원내용·접수기간 확인",
-      "tags": [
-        "청년창업",
-        "카페",
-        "입점",
-        "노원",
-        "서울"
-      ]
-    },
-    {
       "id": "busan-village-enterprise-2027",
       "category": "startup",
       "region": "부산",
@@ -987,31 +884,6 @@
         "통상애로",
         "수출",
         "중소기업"
-      ]
-    },
-    {
-      "id": "busan-interactive-game-2026",
-      "category": "tech",
-      "region": "부산",
-      "title": "[부산] 2026년 실감형 인터랙티브 게임 제작지원 및 실증 사업",
-      "org": "부산광역시 · 부산정보산업진흥원",
-      "target": "동작인식(센서·카메라), AR·XR, 대형 터치 키오스크 등을 활용한 체험 특화 피지컬 인터랙티브 게임콘텐츠 분야 — 공고 시작일 전일 기준 사업장이 부산인 게임콘텐츠 개발 중소기업(지사·이전 확약 포함), 컨소시엄 가능(주관기업 참여율 50% 이상)",
-      "benefit": "과제당 최대 150백만원(총사업비의 10% 이상 자부담). 피지컬 인터랙티브 게임콘텐츠 제작 및 실증거점 현장 적용(게임콘텐츠 제작비 — 인건비·일반용역비 등, 실증거점 설치·시범운영)",
-      "amount_tag": "과제당 최대 1.5억원",
-      "open": "2026-12-15",
-      "deadline": "2026-12-30",
-      "deadline_time": "",
-      "howto": "e나라도움 온라인 접수",
-      "contact": "부산정보산업진흥원 게임산업팀 051-749-9194 / soojoo1224@bipa.kr",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128483",
-      "source": "기업마당 공고(부산광역시)",
-      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128483",
-      "verified": "2026-12-22 · 기업마당 공고 본문에서 대상·지원내용·접수기간 확인",
-      "tags": [
-        "게임",
-        "XR",
-        "실감콘텐츠",
-        "부산"
       ]
     },
     {
@@ -1762,31 +1634,6 @@
       ]
     },
     {
-      "id": "jordan-ujtcf-2027",
-      "category": "tech",
-      "region": "전국",
-      "title": "「제1회 한-요르단 기술융합포럼(UJTCF 2027)」한국 스타트업 참가 공모",
-      "org": "한국생산성본부(KPC) (KOICA 재원)",
-      "target": "공고일(2026-12-24) 기준 사업자등록을 마친 창업 7년 이내 한국 기업(법인 또는 개인사업자)으로, 산업자동화·사이버보안·그린에너지 중 하나 이상의 기술·제품·서비스를 핵심 사업으로 보유하고 영어로 사업 소개·상담이 가능하며 2027.1.8~1.13 출장 일정 전체에 참가할 수 있는 기업",
-      "benefit": "2027.1.12 요르단대학교(UJ)에서 열리는 UJTCF 2027 참가 — 인천↔암만 왕복 이코노미 항공권(1인), 암만 숙박(1인), 포럼 트랙별 분임토의 피칭 기회, 요르단 기업·대학 교수진·유관기관 네트워킹·상담 주선, KJTIET 산학공동과제·UJ 창업지원기관(SVF) 연계 정보 제공. 식비·현지 교통·여행자보험은 본인 부담",
-      "amount_tag": "항공·숙박 제공",
-      "open": "2026-12-24",
-      "deadline": "2026-12-30",
-      "deadline_time": "18:00",
-      "howto": "이메일 접수(cylchoi@kpc.or.kr) — 참가신청서, 요르단 진출 사업계획서(5쪽 이내), 영문 회사소개서, 사업자등록증 사본 등",
-      "contact": "한국생산성본부 국제협력센터 02-398-6422 / cylchoi@kpc.or.kr",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=180027",
-      "source": "K-Startup 공고(한국생산성본부)",
-      "source_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?pbancClssCd=PBC010&schM=view&pbancSn=180027",
-      "verified": "2026-12-25 · K-Startup 공고 본문에서 대상·지원내용·접수기간 확인",
-      "tags": [
-        "글로벌",
-        "요르단",
-        "사이버보안",
-        "스타트업"
-      ]
-    },
-    {
       "id": "gangdong-youth-consulting-2027-01",
       "category": "startup",
       "region": "서울",
@@ -1884,31 +1731,6 @@
         "글로벌",
         "중견기업",
         "매칭펀드"
-      ]
-    },
-    {
-      "id": "gyeonggi-preliminary-village-enterprise-2027",
-      "category": "startup",
-      "region": "경기",
-      "title": "[경기] 2027년 예비마을기업 지정 연장(변경) 공고",
-      "org": "경기도",
-      "target": "경기도 예비마을기업 진입을 희망하는 법인 또는 단체",
-      "benefit": "예비마을기업 2년간 지정, 사업비 1천만원(자부담 20% 이상) 지원 — 마을기업 교육·경영 컨설팅 등 자립 지원사업 참여기회 부여",
-      "amount_tag": "1천만원",
-      "open": "2026-12-09",
-      "deadline": "2026-12-30",
-      "deadline_time": "",
-      "howto": "주사무소 소재지 시군 마을기업 담당부서로 방문 또는 우편 접수",
-      "contact": "경기도 공동체지원과 031-8008-3571 / 소재지 시군 마을기업 문의처는 공고문 10p 참조",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128550",
-      "source": "기업마당 공고(경기도)",
-      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128550",
-      "verified": "2026-12-29 · 기업마당 공고 본문에서 대상·지원내용·접수기간 확인",
-      "tags": [
-        "마을기업",
-        "경기",
-        "예비마을기업",
-        "사업비"
       ]
     },
     {
@@ -2384,6 +2206,206 @@
         "바이브코딩",
         "세종",
         "예비창업자"
+      ]
+    },
+    {
+      "id": "smallbiz-policy-fund-2027",
+      "category": "smallbiz",
+      "region": "전국",
+      "title": "2027년 중소벤처기업부 소상공인 정책자금 융자사업 공고",
+      "org": "중소벤처기업부 · 소상공인시장진흥공단",
+      "target": "「소상공인기본법」 제2조 및 같은 법 시행령 제3조에 따른 소상공인 (세부사업별 업력·매출 등 요건은 공고문 확인)",
+      "benefit": "성장촉진자금, 경영안정자금(신용취약 소상공인자금·재도전특별자금·대환대출), 위기대응자금(재해자금·일시적경영애로자금), 소상공인 이차보전 지원 — 소상공인시장진흥공단 정책자금 대출잔액과 신규 대출예정액을 합산해 기업당 운전자금 5억원 이내 운용",
+      "amount_tag": "최대 5억원",
+      "open": "2026-12-30",
+      "deadline": "2027-12-31",
+      "deadline_time": "",
+      "howto": "소상공인정책자금 누리집 온라인 신청 또는 소상공인시장진흥공단 지역센터(전국 80곳) 방문 접수 — 세부사업별 신청방법·일정이 다르므로 공고문 확인",
+      "contact": "중소기업통합콜센터 1357 · 소상공인통합콜센터 1533-0100 (세부사업별 문의처 공고문 참고)",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000000128599",
+      "source": "기업마당 공고(중소벤처기업부 공고 제2026-705호)",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000000128599",
+      "verified": "2026-12-31 · 기업마당 공고 정보에서 대상·지원내용·신청방법 확인 (세부사업별 접수기간 상이 — 2027년 사업 연도 말 기준으로 표시)",
+      "tags": [
+        "정책자금",
+        "융자",
+        "이차보전",
+        "소상공인"
+      ]
+    },
+    {
+      "id": "smallbiz-employment-insurance-2027",
+      "category": "smallbiz",
+      "region": "전국",
+      "title": "2027년 소상공인 고용보험료 지원사업 공고",
+      "org": "중소벤처기업부 · 소상공인시장진흥공단",
+      "target": "「자영업자 고용보험」에 가입한 소상공인(사업주)",
+      "benefit": "자영업자 고용보험에 가입한 소상공인이 납부한 보험료의 50~80%를 최대 5년(60개월)간 지원(환급)",
+      "amount_tag": "보험료 50~80%",
+      "open": "2026-12-30",
+      "deadline": "2027-12-31",
+      "deadline_time": "",
+      "howto": "온라인 접수 — 고용보험 신규 가입자는 근로복지공단 고용·산재보험 토탈서비스, 기존 가입자는 소상공인24(sbiz24.kr). 세부 절차는 공고문 확인",
+      "contact": "중소기업 통합콜센터 1357 · 근로복지공단 고객센터 1588-0075 · 소상공인24 통합콜센터 1533-0100",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000000128605",
+      "source": "기업마당 공고(중소벤처기업부 공고 제2026-710호)",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000000128605",
+      "verified": "2026-12-31 · 기업마당 공고 정보에서 대상·지원내용·신청방법 확인 (예산 소진 시까지)",
+      "tags": [
+        "고용보험",
+        "보험료지원",
+        "소상공인",
+        "2027"
+      ]
+    },
+    {
+      "id": "gyeongbuk-ibodum-childcare-2026",
+      "category": "smallbiz",
+      "region": "경북",
+      "title": "[경북] 포항시ㆍ경주시 2026년 소상공인 출산장려 아이보듬 사업 참여자 추가모집 공고",
+      "org": "경상북도 · 경상북도경제진흥원",
+      "target": "2026.1.1.~12.31. 사이에 출산한 소상공인 또는 배우자 — ①「소상공인 보호 및 지원에 관한 법률」 제2조 소상공인 ② 거주지와 사업장 주소가 모두 경북 ③ 출산일 기준 1년 전부터 사업장을 운영하고 연 매출액 1,200만원 이상 ④ 사업기간 내 사업장·거주지 주소 유지 (신청지역: 포항·경주)",
+      "benefit": "2026년 내 출산한 소상공인이 연속 6개월간 채용한 대체인력 인건비 월 최대 200만원 지원 (보조인력 포함)",
+      "amount_tag": "월 최대 200만원",
+      "open": "2026-12-29",
+      "deadline": "2027-03-02",
+      "deadline_time": "",
+      "howto": "모이소 앱에서 모바일 접수 (신청 방법은 공고문 7p 참고)",
+      "contact": "경상북도경제진흥원 소상공인지원팀 1800-8730",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000000128608",
+      "source": "기업마당 공고(경상북도)",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000000128608",
+      "verified": "2026-12-31 · 기업마당 공고 정보에서 대상·지원내용·접수기간 확인",
+      "tags": [
+        "소상공인",
+        "출산",
+        "대체인력",
+        "경북"
+      ]
+    },
+    {
+      "id": "cis-ai-city-roadshow-kazakhstan-2027",
+      "category": "tech",
+      "region": "전국",
+      "title": "2027년 CIS AI시티 로드쇼(카자흐스탄) 참가기업 모집 공고",
+      "org": "산업통상부 · 대한무역투자진흥공사(KOTRA)",
+      "target": "카자흐스탄 AI 시장 진출에 관심 있는 중소기업 — AI시티 관련 분야(모빌리티, 안전, 에너지, 도시관리·디지털행정, 기타 AI 솔루션 전반)",
+      "benefit": "CIS AI시티 로드쇼(카자흐스탄) 참가 지원 — 비즈니스 상담회, 시장 설명회, 현장 시찰, 간담회 등 (3.16 우즈베키스탄 로드쇼는 별도 공고로 신청)",
+      "amount_tag": "상담회·시찰 지원",
+      "open": "2026-12-28",
+      "deadline": "2027-01-22",
+      "deadline_time": "",
+      "howto": "무역투자24 온라인 접수",
+      "contact": "KOTRA AI융복합팀 02-3460-7474, aiax@kotra.or.kr",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000000128601",
+      "source": "기업마당 공고(산업통상부)",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000000128601",
+      "verified": "2026-12-31 · 기업마당 공고 정보에서 대상·지원내용·접수기간 확인",
+      "tags": [
+        "AI",
+        "해외진출",
+        "카자흐스탄",
+        "KOTRA"
+      ]
+    },
+    {
+      "id": "cis-ai-city-roadshow-uzbekistan-2027",
+      "category": "tech",
+      "region": "전국",
+      "title": "2027년 CIS AI시티 로드쇼(우즈베키스탄) 참가기업 모집 공고",
+      "org": "산업통상부 · 대한무역투자진흥공사(KOTRA)",
+      "target": "우즈베키스탄 AI 시장 진출에 관심 있는 중소기업 — AI시티 관련 분야(모빌리티, 안전, 에너지, 도시관리·디지털행정, 기타 AI 솔루션 전반)",
+      "benefit": "CIS AI시티 로드쇼(우즈베키스탄) 참가 지원 — 비즈니스 상담회, 시장 설명회, 현장 시찰, 간담회 등 (3.18 카자흐스탄 로드쇼는 별도 공고로 신청)",
+      "amount_tag": "상담회·시찰 지원",
+      "open": "2026-12-28",
+      "deadline": "2027-01-22",
+      "deadline_time": "",
+      "howto": "무역투자24 온라인 접수",
+      "contact": "KOTRA AI융복합팀 02-3460-7474, aiax@kotra.or.kr",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000000128602",
+      "source": "기업마당 공고(산업통상부)",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000000128602",
+      "verified": "2026-12-31 · 기업마당 공고 정보에서 대상·지원내용·접수기간 확인",
+      "tags": [
+        "AI",
+        "해외진출",
+        "우즈베키스탄",
+        "KOTRA"
+      ]
+    },
+    {
+      "id": "tex-corps-2027",
+      "category": "startup",
+      "region": "전국",
+      "title": "2027년 공공기술기반 시장연계 창업탐색 지원사업(TeX-Corps) 시행 공고",
+      "org": "과학기술정보통신부 · 과학기술사업화진흥원",
+      "target": "(유형1 일반형) 신규 실험실창업혁신단(미소재 7개 시·도 대학·과기원), 공공연구성과 기반 실험실창업탐색팀 / (유형2 재도전형) 대학·출연(연)·공공기관·비영리법인·기술지주회사 등 재도전교육기관, 공공기술창업기업 휴·폐업자·텍스코어 수료 후 미창업팀 등",
+      "benefit": "실험실창업탐색팀 대상 국내·외 시장탐색교육(잠재고객 인터뷰로 사업화 타당성 검증·Pivoting, 美 NSF I-Corps 방법론)과 창업보육(멘토링, 창업공간·장비 대여, 시제품 제작 등) / 재도전팀은 전문진단 및 국내·외 시장 재검증 지원",
+      "amount_tag": "시장탐색·보육 지원",
+      "open": "2027-01-06",
+      "deadline": "2027-01-20",
+      "deadline_time": "",
+      "howto": "범부처통합연구지원시스템(IRIS) 온라인 접수",
+      "contact": "과학기술사업화진흥원 창업탐색선도센터 02-6347-5549, gungun@compa.re.kr · IRIS 고객센터 1877-2041",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000000128604",
+      "source": "기업마당 공고(과학기술정보통신부)",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000000128604",
+      "verified": "2026-12-31 · 기업마당 공고 정보에서 대상·지원내용·접수기간 확인",
+      "tags": [
+        "창업",
+        "TeX-Corps",
+        "실험실창업",
+        "시장탐색"
+      ]
+    },
+    {
+      "id": "open-collab-rnd-2027-h1",
+      "category": "tech",
+      "region": "전국",
+      "title": "2027년 상반기 개방협력형기술개발(R&D) 사업(기술이전사업화, 구매연계ㆍ상생협력) 시행계획 공고",
+      "org": "중소벤처기업부 · 중소기업기술정보진흥원",
+      "target": "「중소기업기본법」 제2조에 따른 중소기업 (내역사업별 신청자격 상이, 공고문 참고)",
+      "benefit": "연구개발비의 75% 이내 지원 — 기술이전사업화(기술이전사업화, TRL점프업) 1단계 9개월·1억원 / 구매연계·상생협력 최대 2년·6억원 이내",
+      "amount_tag": "최대 6억원",
+      "open": "2026-12-30",
+      "deadline": "2027-12-31",
+      "deadline_time": "",
+      "howto": "범부처통합연구지원시스템(IRIS) 온라인 접수 — 내역사업별 접수일정은 개별 공고 확인",
+      "contact": "중소기업 통합콜센터 1357 · IRIS 콜센터 1877-2041",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000000128603",
+      "source": "기업마당 공고(중소벤처기업부 공고 제2026-699호)",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000000128603",
+      "verified": "2026-12-31 · 기업마당 공고 정보에서 대상·지원내용·접수방법 확인 (내역사업별 접수기간 상이 — 연도 말 기준으로 표시)",
+      "tags": [
+        "R&D",
+        "기술이전",
+        "구매연계",
+        "중소기업"
+      ]
+    },
+    {
+      "id": "tech-transfer-foundation-2027",
+      "category": "tech",
+      "region": "전국",
+      "title": "2027년 중소기업 기술거래 기반조성사업 시행계획 공고",
+      "org": "중소벤처기업부 · 기술보증기금",
+      "target": "「중소기업기본법」 제2조에 따른 중소기업 (세부사업별 지원대상 상이, 공고문 참고)",
+      "benefit": "기술거래 서포터즈, 공급기술 DB 고도화, 글로벌 진출기업 역량강화, 혁신중개 촉진 지원, 유휴특허 기술활용 촉진 지원 — 사업별 특성에 따라 대상·규모·지원내용이 달라 개별 공고 확인 필요",
+      "amount_tag": "시행계획 공고",
+      "open": "2026-12-30",
+      "deadline": "2027-12-31",
+      "deadline_time": "",
+      "howto": "시행계획 공고로 세부사업별 신청 방법·일정은 추후 개별 공고",
+      "contact": "중소벤처기업지원사업 통합콜센터 1357",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000000128607",
+      "source": "기업마당 공고(중소벤처기업부)",
+      "source_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000000128607",
+      "verified": "2026-12-31 · 기업마당 공고 정보에서 대상·지원내용 확인 (세부사업 일정 추후 공지 — 연도 말 기준으로 표시)",
+      "tags": [
+        "기술거래",
+        "특허",
+        "시행계획",
+        "중소기업"
       ]
     }
   ]
